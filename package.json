@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-omp-queue",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "keywords": [
     "bb-plugin", "queue", "follow-ups", "composer", "shortcuts"
@@ -11,7 +11,7 @@
   },
   "bb": {
     "name": "OMP Queue",
-    "description": "Queue a follow-up without interrupting the agent. Use the send menu, Ctrl+Q, or an arrow prefix.",
+    "description": "Queue a follow-up without interrupting the agent with Ctrl+Q or an arrow prefix.",
     "branding": {
       "icon": "ListTodo"
     },
@@ -20,7 +20,7 @@
   },
   "bbMarketplace": {
     "category": "thread-content",
-    "screenshots": ["./screenshots/send-menu.png", "./screenshots/prefix.png"]
+    "screenshots": ["./screenshots/prefix.png"]
   },
   "devDependencies": {
     "@get-bb/plugin-sdk": "0.6.255",

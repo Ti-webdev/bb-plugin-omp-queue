@@ -48,10 +48,5 @@ export default definePluginApp(app => {
   app.composer.customize({
     id: 'queue', scopes: ['thread'],
     banners: [{id: 'keys', chrome: 'bare', component: QueueKeys}],
-    sendMenu: [{
-      id: 'queue', label: 'Add to queue', icon: 'ListTodo',
-      disabled: composer => composer.isSubmittingBlocked || composer.isSubmitting,
-      run: ({composer}) => queue(composer),
-    }],
   });
 });

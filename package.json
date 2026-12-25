@@ -1,6 +1,6 @@
 {
-  "name": "bb-plugin-omp-queue",
-  "version": "0.1.1",
+  "name": "bb-plugin-follow-up-queue",
+  "version": "0.1.2",
   "type": "module",
   "keywords": [
     "bb-plugin", "queue", "follow-ups", "composer", "shortcuts"
@@ -10,8 +10,8 @@
     "bbPluginSdk": ">=0.6.255"
   },
   "bb": {
-    "name": "OMP Queue",
-    "description": "Queue a follow-up without interrupting the agent with Ctrl+Q or an arrow prefix.",
+    "name": "Follow-up Queue",
+    "description": "Press Ctrl+Q or use an arrow prefix to queue a follow-up without interrupting the current turn.",
     "branding": {
       "icon": "ListTodo"
     },

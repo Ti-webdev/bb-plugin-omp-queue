@@ -1,4 +1,4 @@
-Working on a fix and already thinking about the next test? Write the follow-up now and let the agent finish its current turn first.
+Working on a fix and already thinking about the next test? Write the follow-up now and let the agent finish its current turn first. Follow-up Queue uses BB’s own queue and does not require a specific agent.
 
 ## Add a follow-up
 
